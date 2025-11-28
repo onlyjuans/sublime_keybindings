@@ -1,0 +1,10 @@
+[
+    {"keys": ["ctrl+1"], "command": "toggle_comment", "args": { "block": false } },
+    {"keys": ["ctrl+alt+e"], "command": "open_dir", "args": {"dir": "$file_path", "file": "$file_name"} },
+    { "keys": ["f11"], "command": "jump_back" },
+    { "keys": ["alt+-"], "command": "toggle_full_screen" },
+    { "keys": ["ctrl+shift+o"], "command": "prompt_open_folder" },
+    { "keys": ["ctrl+k"], "command": "toggle_side_bar" },
+    { "keys": ["ctrl+shift+k"], "command": "copy_path" },
+
+]
